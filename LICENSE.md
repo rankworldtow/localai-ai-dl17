@@ -1,4 +1,4 @@
-# 
+# VIP LocalAI presets. Featuring semantic-search and model-deployment — optimized for maximum performance and efficiency.
 
 
 
